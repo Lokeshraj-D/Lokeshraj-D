@@ -1,35 +1,31 @@
-Hi 👋 My name is Lokeshraj D
-============================
+# Lokeshraj D
 
-ML Enthusiast 
------------------------------------
+Computer vision engineer working on on-device perception for robots and drones.
 
-I’m a passionate coder with intermediate experience in Python, Web development, CP and React. 
+## What I work on
 
-* 🌍  I'm based in Chennai
-* ✉  You can contact me at [lokeshraj.d2025@gmail.com](mailto:lokeshraj.d2025@gmail.com)
-* 🧠  I'm learning Flutter and React
-* 🤝  I'm open to collaborating on interesting projects
-* 🧑‍💻  I love solving competetive problem
+- Detection, tracking and video pipelines that run on NVIDIA Jetson (Nano, Orin NX)
+- Model optimization with ONNX, TensorRT and INT8 quantization
+- Camera, gimbal and model integration with ROS 2
+- Currently going deeper into camera geometry, calibration and depth estimation
 
-### Experience
+## Experience
 
-* Software Engineer Intern - Ford Motor Company (Aug 2023 - Oct 2023)
+**Computer Vision Engineer, SKEYEBOTS** (Sep 2025 – present)
+The only CV engineer for the first 10+ months. Built the CV stack from scratch: long-range human detection from drone video, GStreamer streaming over multiple protocols, and EO/IR/SWIR camera control with gimbal tracking, all running on Jetson.
 
-### Skills
+**ML Intern, Ford Global Technology & Business Center** (Aug 2023 – Oct 2023)
+Derived driver-ranking metrics from simulation data and built the ML pre-processing that filtered noise from 100,000+ data points.
 
-[![My Skills](https://skillicons.dev/icons?i=java,react,nextjs,flutter,dart,mysql,processing,postman,supabase,mongodb,postgres,r,nodejs,express,git,github,linux,arduino,spring,ros,c,cpp,py,js,ts,html,css,vscode)]
+## Selected projects
 
-### Badges
+- **Hybrid crowd counting model** (B.Tech thesis): EfficientNet-B1 backbone, a three-column MCNN and a YOLOv8s head detector, trained and evaluated on ShanghaiTech and Mall.
+- **[Smart glass face recognition](https://github.com/Lokeshraj-D/Face-Recognition-and-Emotion-detection-for-TinyML)** (2024 prototype): Haar-cascade detection and a MobileNetV3-Small classifier, quantized to INT8 (4.0 MB to 1.3 MB) for microcontroller deployment. Notebooks only.
 
-<b>My GitHub Stats</b>
+## Skills
 
-<p>
-<!-- <a href="http://www.github.com/Aadhithya-D"><img src="https://github-readme-stats.vercel.app/api?username=Aadhithya-D&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Aadhithya-D's GitHub stats" /></a> -->
-<a href="http://www.github.com/Lokeshraj-D"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Lokeshraj&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-<a href="https://github.com/Lokeshraj-D" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lokeshraj-D&langs_count=8&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages&layout=compact" alt="Top Languages" /></a>
-</p>
+Python, C++ (working knowledge), PyTorch, TensorFlow/TFLite, OpenCV, ROS 2, GStreamer, TensorRT, ONNX, Linux, Git
 
-### Socials
+## Contact
 
-<p align="left"> <a href="https://www.github.com/Lokeshraj-D" target="blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/lokeshraj-d-1b0001227/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> </p>
+[lokeshraj.d2025@gmail.com](mailto:lokeshraj.d2025@gmail.com) · [LinkedIn](https://www.linkedin.com/in/lokeshraj-d-1b0001227/)
